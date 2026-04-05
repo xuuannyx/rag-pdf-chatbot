@@ -1,0 +1,4 @@
+# After: pip install -r requirements.txt
+# Then:  pip install -r requirements-hf.txt
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0

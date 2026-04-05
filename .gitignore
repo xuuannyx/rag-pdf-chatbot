@@ -1,0 +1,10 @@
+.env
+.venv/
+.venv-slim/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+data/pdfs/
+data/faiss_index/
